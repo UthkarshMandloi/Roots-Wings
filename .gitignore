@@ -1,0 +1,7 @@
+.buildverse-next/
+.buildverse-next-verify/
+.roots-wings-next/
+.next/
+node_modules/
+tsconfig.tsbuildinfo
+.env.local

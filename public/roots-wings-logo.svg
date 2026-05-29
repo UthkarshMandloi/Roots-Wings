@@ -1,0 +1,45 @@
+<svg width="1024" height="720" viewBox="0 0 1024 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="text" x1="175" y1="610" x2="850" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#47F3DE"/>
+      <stop offset="0.45" stop-color="#FFD166"/>
+      <stop offset="0.72" stop-color="#FF5E7E"/>
+      <stop offset="1" stop-color="#8A73FF"/>
+    </linearGradient>
+    <linearGradient id="wingA" x1="90" y1="245" x2="416" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#59FFE7"/>
+      <stop offset="1" stop-color="#5B6CFF"/>
+    </linearGradient>
+    <linearGradient id="wingB" x1="935" y1="245" x2="610" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD166"/>
+      <stop offset="0.45" stop-color="#FF5E7E"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 1 0 1 0 0 0.45 0 0 1 0 0.25 0 0 0 0.8 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="720" fill="transparent"/>
+  <path d="M111 472C235 502 373 497 512 459C660 419 801 421 930 468" stroke="url(#text)" stroke-width="13" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M506 135C454 185 436 244 451 313C467 386 423 430 347 454C432 457 499 427 539 364C580 298 573 221 506 135Z" fill="#3EE7A6"/>
+  <path d="M511 167C471 229 468 302 512 380C477 358 455 322 447 275C438 221 459 184 511 167Z" fill="#8EFF62" opacity=".78"/>
+  <path d="M512 147C489 196 489 249 512 306C534 248 534 196 512 147Z" fill="#FF8A2A"/>
+  <path d="M512 310C492 366 460 416 415 462" stroke="#FFB74A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M512 310C535 366 568 416 612 462" stroke="#FFB74A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M512 304C503 371 504 422 512 470" stroke="#FFD166" stroke-width="15" stroke-linecap="round"/>
+  <path d="M335 463C397 432 458 432 512 475C437 491 380 489 335 463Z" fill="#FFF4CF"/>
+  <path d="M690 463C628 432 567 432 512 475C587 491 645 489 690 463Z" fill="#FFF4CF"/>
+  <path d="M337 462C408 449 462 455 512 475" stroke="#FF8A2A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M687 462C616 449 562 455 512 475" stroke="#FF8A2A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M427 325C325 293 201 240 105 164C134 284 230 383 391 431C359 397 374 354 427 325Z" fill="url(#wingA)" filter="url(#glow)"/>
+  <path d="M597 325C700 293 824 240 919 164C891 284 794 383 633 431C666 397 650 354 597 325Z" fill="url(#wingB)" filter="url(#glow)"/>
+  <path d="M151 216C220 282 310 325 407 351" stroke="#DFFFF9" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+  <path d="M873 216C804 282 714 325 617 351" stroke="#FFEBD1" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+  <path d="M512 68C555 115 565 177 543 254H481C458 177 468 115 512 68Z" fill="#FFF5E8" stroke="#FF6B2C" stroke-width="8"/>
+  <path d="M512 73C529 101 537 130 535 161H489C487 130 495 101 512 73Z" fill="#FF4D3D"/>
+  <circle cx="512" cy="171" r="20" fill="#42E8FF" stroke="#133455" stroke-width="8"/>
+  <path d="M489 254L463 306L499 287L512 335L526 287L562 306L535 254H489Z" fill="#FF6B2C"/>
+  <text x="512" y="642" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="94" font-weight="900" fill="url(#text)" stroke="#111" stroke-width="3">roots&amp;wings</text>
+</svg>
